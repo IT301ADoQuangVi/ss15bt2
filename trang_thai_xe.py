@@ -5,7 +5,7 @@ class VehicleBoard:
         self._size = 0
 
     def _index(self, code):
-        return (sum(ord(char) for char in code) + 5) % self._capacity
+        return (sum(ord(char) for char in code) + 6) % self._capacity
 
     def put(self, code, status):
         bucket = self._buckets[self._index(code)]
